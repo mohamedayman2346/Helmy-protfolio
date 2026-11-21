@@ -17,7 +17,7 @@ export default function App() {
           </div>
           <h1 className="text-5xl/tight font-bold mb-6">Hi, " Helmy " </h1>
           <p className="text-base/loose mb-6 opacity-50">
-            Ambitious Student and Front-End Developer with 1 year of intensive
+            Ambitious Student and Front-End Developer with 3 year of intensive
             experience in building dynamic, user-friendly web interfaces using
             React, JavaScript, HTML/CSS, and Tailwind. My background includes a
             strong foundation in Data Structures and Algorithms (Python/C++). I

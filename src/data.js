@@ -113,6 +113,7 @@ import project3 from "../assets/proyek/Food-Deleviry.png";
 import project4 from "../assets/proyek/ecommerce.png";
 import project5 from "../assets/proyek/lamaDev.png";
 import project6 from "../assets/proyek/metaVersal.png";
+import project7 from "../assets/proyek/helmyStore.png";
 
 
 export const listProyek = [
@@ -168,6 +169,15 @@ export const listProyek = [
     desk: "Simple landing page of Meta Versal with responsive design",
     tools: ["HTML", "CSS", "Javascript", "Tailwind", "React js"],
     href: 'https://meta-versal.vercel.app/',
+    dad: "1200",
+  },
+  {
+    id: 7,
+    gambar: project7,
+    nama: "Helmy Store",
+    desk: "Product management dashboard and storefront in Next.js and Tailwind CSS featuring bulk Excel imports, dynamic product pages with a Swiper.js gallery, and structured App Router layouts.",
+    tools: ["HTML", "CSS", "Javascript", "Tailwind","React", "Next.JS", "Swiper.js", "REST APIs"],
+    href: 'https://helmy-store.vercel.app//',
     dad: "1200",
   },
  
