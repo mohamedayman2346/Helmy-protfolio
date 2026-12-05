@@ -113,7 +113,7 @@ import project3 from "../assets/proyek/Food-Deleviry.png";
 import project4 from "../assets/proyek/ecommerce.png";
 import project5 from "../assets/proyek/lamaDev.png";
 import project6 from "../assets/proyek/metaVersal.png";
-import project7 from "../assets/proyek/helmyStore.png";
+import project7 from "../assets/proyek/HelmyStore.png";
 
 
 export const listProyek = [
